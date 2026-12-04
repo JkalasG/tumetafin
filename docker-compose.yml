@@ -1,0 +1,16 @@
+services:
+  tumetafin:
+    build: .
+    image: tumetafin-web
+    container_name: tumetafin
+    restart: always
+    # Sin "ports": solo se llega al sitio por la red del proxy
+    expose:
+      - "80"
+    networks:
+      - red-agencia
+
+networks:
+  red-agencia:
+    external: true
+    name: docker_red-agencia
