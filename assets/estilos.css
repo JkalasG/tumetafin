@@ -260,27 +260,10 @@ input:focus { border-color: var(--bufanda); }
 .por-anio .recibo { max-width: none; margin-top: 0; }
 .sello { font: 800 clamp(3rem, 8vw, 5.5rem)/1 var(--titular); color: var(--moneda); -webkit-text-stroke: 2px var(--tinta); margin: 0 0 8px; }
 
-/* Piloto: una sola acción */
-.piloto-cab { padding: 14px 0; background: var(--cielo); }
-.piloto-cab .caja { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.pestanas { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 20px; }
-.pestanas button { font: 700 1rem var(--titular); border: 2px solid var(--tinta); border-radius: 99px; background: var(--blanco); color: var(--tinta); padding: 7px 18px; cursor: pointer; }
-.pestanas button[aria-pressed="true"] { background: var(--bosque); color: var(--blanco); }
-.sintomas label { display: flex; gap: 14px; align-items: center; background: var(--blanco); color: var(--tinta); border: 2px solid var(--linea); border-radius: 14px; padding: 14px 18px; margin-bottom: 10px; cursor: pointer; max-width: 640px; }
-.sintomas label:has(:checked) { border-color: var(--shiba); background: var(--moneda-clara); }
-.planes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 28px; }
-.plan-caja { background: var(--blanco); color: var(--tinta); border: 2px solid var(--tinta); border-radius: 20px; padding: 20px; display: flex; flex-direction: column; text-align: left; }
-.plan-caja.elegido { background: var(--moneda-clara); box-shadow: 0 8px 0 var(--moneda); }
-.plan-caja b { font: 800 2.3rem/1.1 var(--titular); }
-.plan-caja ul { padding-left: 1.1em; font-size: .93rem; flex: 1; }
-.formulario { background: var(--blanco); color: var(--tinta); border: 2px solid var(--tinta); border-radius: 24px; padding: 26px; box-shadow: 0 8px 0 var(--tinta); max-width: 520px; }
-.formulario label { display: block; font-weight: 700; margin-bottom: 14px; }
-.formulario input, .formulario select { margin-top: 4px; font-weight: 400; }
-.formulario .boton { width: 100%; }
+/* Preguntas desplegables */
 details.duda { background: var(--blanco); border: 2px solid var(--linea); border-radius: 14px; padding: 14px 18px; margin-bottom: 10px; max-width: 760px; }
 details.duda summary { cursor: pointer; font: 700 1.1rem var(--titular); }
 details.duda p { margin: 10px 0 0; }
-.flotante { position: fixed; right: 16px; bottom: 16px; z-index: 20; }
 
 @media (max-width: 960px) {
   .portada .rejilla, .con-indice, .simulador, .por-anio { grid-template-columns: minmax(0, 1fr); }
@@ -288,7 +271,6 @@ details.duda p { margin: 10px 0 0; }
   .indice { position: static; display: flex; flex-wrap: wrap; gap: 6px; padding-top: 20px; }
   .indice a { background: var(--blanco); }
   .controles { position: static; max-height: none; }
-  .planes { grid-template-columns: repeat(2, 1fr); }
   .lienzo { grid-template-columns: 1fr 1fr; }
   .lienzo a { grid-column: auto; grid-row: auto; }
   .lienzo .l-valor, .lienzo .l-ingresos, .lienzo .l-costos { grid-column: 1 / -1; }
@@ -301,7 +283,7 @@ details.duda p { margin: 10px 0 0; }
   .camino { grid-template-columns: 1fr; gap: 22px; }
   .camino li { padding: 0 0 0 54px; min-height: 40px; }
   .camino li::after { display: none; }
-  .planes, .lienzo { grid-template-columns: 1fr; }
+  .lienzo { grid-template-columns: 1fr; }
   .telefonos figure:nth-child(2) { translate: none; }
   .cabecera .boton { font-size: .85rem; padding: .45em .7em; }
   .marca { font-size: 1.25rem; }
@@ -312,4 +294,4 @@ details.duda p { margin: 10px 0 0; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .sector.resaltado > .caja, .ficha.resaltado { box-shadow: 0 0 0 5px var(--moneda); }
 }
-@media print { .mapa, .copiar, .flotante { display: none; } }
+@media print { .mapa, .copiar { display: none; } }

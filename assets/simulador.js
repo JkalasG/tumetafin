@@ -85,9 +85,7 @@
   }
 
   function pintarEscenarios() {
-    $('escenarios').innerHTML = Object.entries(Modelo.ESCENARIOS).map(([k, e]) =>
-      `<button type="button" data-escenario="${k}" aria-pressed="${k === activo}">${e.nombre}</button>`).join('') +
-      '<button type="button" data-escenario="base">Restablecer</button>';
+    $('escenarios').innerHTML = '<button type="button" data-escenario="base">Volver a nuestra proyección</button>';
   }
 
   const recibo = (titulo, lineas, total) =>

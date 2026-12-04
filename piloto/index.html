@@ -3,88 +3,109 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Entra al piloto de TuMetaFin: 30 días gratis con todo Pro</title>
-  <meta name="description" content="Anota tus gastos, ahorra con metas y mira crecer a Inu. 30 días gratis con todo Pro. Inscríbete por WhatsApp.">
-  <meta property="og:title" content="Piloto TuMetaFin: 30 días gratis">
-  <meta property="og:description" content="¿En qué se te fue la plata este mes?">
-  <meta property="og:image" content="../assets/img/compartir.jpg">
+  <title>30 días gratis: descubre en qué se va tu plata | TuMetaFin</title>
+  <meta name="description" content="Anota cada gasto en segundos, también los de efectivo, y ponle fecha a tu meta. Entra gratis al piloto de TuMetaFin.">
+  <meta property="og:title" content="¿En qué se fue tu plata este mes?">
+  <meta property="og:description" content="30 días gratis en el piloto de TuMetaFin.">
+  <meta property="og:image" content="https://tumetafin.vercel.app/assets/img/compartir.jpg">
+  <meta property="og:url" content="https://tumetafin.vercel.app/piloto/">
   <meta name="theme-color" content="#14503c">
   <link rel="icon" href="../assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Baloo+2:wght@600;700;800&display=swap">
   <link rel="stylesheet" href="../assets/estilos.css">
+  <link rel="stylesheet" href="../assets/embudo.css">
 </head>
-<body data-raiz="../" data-embudo>
-<header class="piloto-cab">
+<body class="embudo t-persona" data-raiz="../" data-embudo data-quien="solo yo">
+<header class="e-cab">
   <div class="caja">
     <span class="marca"><img src="../assets/img/moneda.png" alt="" width="46" height="46">TuMetaFin</span>
-    <a class="boton chico" href="#inscripcion">Quiero mi lugar</a>
+    <a class="boton cta chico" data-cta data-mensaje="Hola, quiero mis 30 días gratis del piloto de TuMetaFin." href="https://wa.me/59165585528"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M8.5 8.2c.3 3.6 3.7 7 7.3 7.3l1.1-1.7-2.3-1.1-1 1c-1.3-.5-2.800-2-3.3-3.3l1-1-1.1-2.3Z" class="tubo"/></svg><span>30 días gratis</span></a>
   </div>
 </header>
 <main>
 
-  <section class="portada sector" id="oferta" style="padding-bottom:48px">
-    <div class="caja rejilla">
-      <div>
-        <div class="pestanas" role="group" aria-label="¿Quién va a ahorrar?">
-          <button type="button" data-perfil="persona" aria-pressed="true">Solo yo</button>
-          <button type="button" data-perfil="pareja" aria-pressed="false">En pareja</button>
-          <button type="button" data-perfil="grupo" aria-pressed="false">En grupo</button>
-        </div>
-        <h1 id="titular">Este mes vas a saber en qué se fue tu plata</h1>
-        <p class="entrada" id="bajada">Entra al piloto: 30 días gratis con todo el plan Pro, anotando en segundos y con Inu cuidando tu racha.</p>
-        <p class="fila"><a class="boton" href="#inscripcion">Quiero mis 30 días gratis</a></p>
-        <p class="nota">Te inscribes por WhatsApp. Cancelas cuando quieras.</p>
+  <section class="e-hero sector" id="oferta">
+    <div class="caja">
+      <div class="e-texto">
+        <h1>Descubre en qué se va tu plata antes de que se acabe</h1>
+        <p class="uvp">Anota cada gasto en segundos, también los de efectivo, y ponle fecha a tu meta. Más simple que el cuaderno, con Inu para que no lo dejes.</p>
+        <a class="boton cta grande" data-cta data-mensaje="Hola, quiero mis 30 días gratis del piloto de TuMetaFin." href="https://wa.me/59165585528"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M8.5 8.2c.3 3.6 3.7 7 7.3 7.3l1.1-1.7-2.3-1.1-1 1c-1.3-.5-2.800-2-3.3-3.3l1-1-1.1-2.3Z" class="tubo"/></svg><span>Quiero mis 30 días gratis</span></a>
+        <p class="micro">Hoy no pagas nada. Se abre WhatsApp con tu mensaje listo.</p>
+        <p class="mini"><b>8 de 8</b> personas que entrevistamos en El Alto dijeron que la usarían o la probarían.</p>
       </div>
-      <img class="inu" src="../assets/img/inu.webp" width="760" height="742" alt="Inu abrazando la moneda de TuMetaFin">
+      <div class="e-visual"><img class="cel" src="../assets/img/app-inicio.webp" width="420" height="923" alt="Pantalla de inicio de TuMetaFin con Inu, racha de 11 días y botones para anotar un gasto"><div class="chapa a"><b>Almuerzo, Bs 15</b><span>anotado en segundos</span></div><div class="chapa b"><b>Celular nuevo: 62%</b><span>aparta Bs 40.91 por semana</span></div></div>
     </div>
   </section>
 
-  <section class="banda blanca sector" id="te-pasa">
+  <div class="e-cifras"><ul class="caja"><li><b>8 de 8</b><span>la usarían o la probarían</span></li><li><b>5 de 8</b><span>eligieron registro rápido y metas</span></li><li><b>30 días</b><span>gratis con todo Pro</span></li></ul></div>
+
+  <section class="banda sector" id="te-pasa">
     <div class="caja">
-      <h2>¿Te pasa esto?</h2>
-      <p>Marca lo que reconozcas.</p>
-      <div class="sintomas" id="sintomas"></div>
-      <div class="aviso" id="diagnostico" aria-live="polite" hidden><p></p></div>
+      <h2>¿Te suena?</h2>
+      <ul class="dolores"><li><p class="duele">Cobras y a las dos semanas no sabes en qué se fue.</p><p class="alivio">Cada gasto queda anotado por categoría y lo ves por día o por mes.</p></li><li><p class="duele">Pagas en efectivo, con el apuro, y se te olvida anotarlo.</p><p class="alivio">Un aviso diario, a la hora que elijas, te recuerda anotarlo.</p></li><li><p class="duele">Empiezas el cuaderno con ganas y al cuarto día lo dejas.</p><p class="alivio">Inu sube de nivel y tu racha crece cada día que cumples.</p></li><li><p class="duele">La meta siempre queda para el próximo mes.</p><p class="alivio">Pones monto y fecha, y la app te dice cuánto apartar por semana.</p></li></ul>
+      <p class="centrado"><a class="boton cta " data-cta data-mensaje="Hola, quiero mis 30 días gratis del piloto de TuMetaFin." href="https://wa.me/59165585528"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M8.5 8.2c.3 3.6 3.7 7 7.3 7.3l1.1-1.7-2.3-1.1-1 1c-1.3-.5-2.800-2-3.3-3.3l1-1-1.1-2.3Z" class="tubo"/></svg><span>Quiero mis 30 días gratis</span></a></p>
+    </div>
+  </section>
+
+  <section class="banda blanca sector" id="calcula">
+    <div class="caja">
+      <h2>Haz la cuenta de tus gastos chicos</h2>
+      <p>Mueve los controles. Es lo que no se siente al pagar.</p>
+      <div class="calc" data-calc="gastos">
+        <div class="calc-in">
+          <label for="diario">Al día, en antojos, refrescos o snacks <output id="diario-v"></output></label>
+          <input type="range" id="diario" min="0" max="60" step="1" value="10">
+          <label for="semanal">A la semana, en taxis y gastos de apuro <output id="semanal-v"></output></label>
+          <input type="range" id="semanal" min="0" max="300" step="5" value="40">
+        </div>
+        <div class="calc-out" aria-live="polite">
+          <p>Se te van al año</p>
+          <b class="cifra" id="anual"></b>
+          <p id="detalle"></p>
+          <a class="boton cta ancho" data-cta data-mensaje="Hola, quiero mis 30 días gratis del piloto de TuMetaFin." href="https://wa.me/59165585528"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M8.5 8.2c.3 3.6 3.7 7 7.3 7.3l1.1-1.7-2.3-1.1-1 1c-1.3-.5-2.800-2-3.3-3.3l1-1-1.1-2.3Z" class="tubo"/></svg><span>Quiero recuperar esa plata</span></a>
+          <p class="nota">30 días gratis. Después, Pro cuesta Bs 30 al mes.</p>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="banda cielo sector" id="asi-funciona">
     <div class="caja centrado">
-      <h2>Tres cosas, todos los días</h2>
-      <div class="telefonos">
-        <figure><img src="../assets/img/app-registro.webp" width="420" height="923" loading="lazy" alt="Registro de un gasto"><figcaption><b>Anotas</b>Monto y categoría, o «Hoy no gasté».</figcaption></figure>
-        <figure><img src="../assets/img/app-evoluciona.webp" width="420" height="923" loading="lazy" alt="Inu evoluciona de etapa"><figcaption><b>Inu crece</b>Tu constancia lo hace evolucionar.</figcaption></figure>
-        <figure><img src="../assets/img/app-recordatorios.webp" width="420" height="923" loading="lazy" alt="Recordatorios de la app"><figcaption><b>No se te olvida</b>Aviso diario y antes de cada pago.</figcaption></figure>
-      </div>
+      <h2>Así se usa</h2>
+      <div class="telefonos"><figure><img class="cel" src="../assets/img/app-registro.webp" width="420" height="923" loading="lazy" alt="Teclado para registrar un gasto de Bs 15"><figcaption><b>Anota</b>Monto, categoría y listo. Si no gastaste, marca «Hoy no gasté».</figcaption></figure><figure><img class="cel" src="../assets/img/app-metas.webp" width="420" height="923" loading="lazy" alt="Metas de ahorro con su porcentaje y monto semanal"><figcaption><b>Ponle fecha a tu meta</b>Ves cuánto llevas y cuánto apartar cada semana.</figcaption></figure><figure><img class="cel" src="../assets/img/app-evoluciona.webp" width="420" height="923" loading="lazy" alt="Inu sube de nivel"><figcaption><b>Vuelve mañana</b>Cada día cumplido hace crecer a Inu.</figcaption></figure></div>
     </div>
   </section>
 
   <section class="banda bosque sector" id="prueba">
     <div class="caja">
-      <h2>Lo que nos dijeron en El Alto</h2>
-      <div class="marcador" style="background:var(--bosque-hondo)"><b>8 de 8</b><span>la usarían o la probarían</span></div>
-      <div class="marcador" style="background:var(--bosque-hondo)"><b>5 de 8</b><span>eligieron el registro rápido y las metas</span></div>
-      <p class="nota">8 entrevistas con demostración, 27/11/2026. Todavía somos nuevos: el piloto es para construirla con tu opinión.</p>
-      <ol class="camino">
-        <li><b>Hoy</b>Reservas tu lugar por WhatsApp y te enviamos el acceso.</li>
-        <li><b>30 días</b>Usas todo Pro sin pagar. Te acompañamos por WhatsApp.</li>
-        <li><b>Día 25</b>Te mostramos tus logros y los planes.</li>
-        <li><b>Día 31</b>Si quieres seguir, te enviamos el QR por WhatsApp.</li>
-      </ol>
+      <h2>Lo que nos contaron en El Alto</h2>
+      <p class="entrada">Frases de las entrevistas en las que mostramos la app, el 27 de noviembre de 2026.</p>
+      <div class="frases"><figure class="frase"><blockquote>«En el día a día, el dinero se va gastando de una forma muy rápida.»</blockquote><figcaption>Anota sus gastos en cuaderno</figcaption></figure><figure class="frase"><blockquote>«La verdad no me alcanzó. Me faltó dinero para varias cositas.»</blockquote><figcaption>Anota sus gastos en cuaderno</figcaption></figure><figure class="frase"><blockquote>«Algunos pagos en efectivo no logro registrarlos, por olvido, por el apuro.»</blockquote><figcaption>Trabaja por cuenta propia</figcaption></figure><figure class="frase"><blockquote>«Sí, es un poco didáctica, sí me interesaría.»</blockquote><figcaption>Después de ver la demostración</figcaption></figure><figure class="frase"><blockquote>«Registrar gastos rápido, buenísima esa.»</blockquote><figcaption>Al elegir sus funciones</figcaption></figure><figure class="frase"><blockquote>«El dibujo y la manera en que puede crecer.»</blockquote><figcaption>Lo primero que le llamó la atención</figcaption></figure></div>
+      <h3 class="pid-t">Lo pidieron y ya está en la app</h3><ul class="pidieron"><li><p><span>Nos pidieron</span>Que te recuerde los pagos de crédito un día antes.</p><p><span>Ya está en la app</span>Pagos programados con aviso el día anterior.</p></li><li><p><span>Nos pidieron</span>Poder repetir los gastos frecuentes.</p><p><span>Ya está en la app</span>Gastos como pasaje o almuerzo quedan a un toque en el inicio.</p></li><li><p><span>Nos pidieron</span>No olvidar los pagos en efectivo.</p><p><span>Ya está en la app</span>Aviso diario para anotar el efectivo del día.</p></li></ul>
+      <p class="fila centro"><a class="boton cta " data-cta data-mensaje="Hola, quiero mis 30 días gratis del piloto de TuMetaFin." href="https://wa.me/59165585528"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M8.5 8.2c.3 3.6 3.7 7 7.3 7.3l1.1-1.7-2.3-1.1-1 1c-1.3-.5-2.800-2-3.3-3.3l1-1-1.1-2.3Z" class="tubo"/></svg><span>Quiero mis 30 días gratis</span></a></p>
     </div>
   </section>
 
   <section class="banda blanca sector" id="planes">
-    <div class="caja">
-      <h2>Primero gratis. Después eliges.</h2>
-      <p>Los primeros 30 días incluyen todo Pro, sea cual sea el plan que marques.</p>
-      <div class="planes">
-        <div class="plan-caja" data-plan="Básico"><h3>Básico</h3><b>Bs 10</b><span>al mes</span><ul><li>Registro rápido e historial</li><li>1 meta y 1 mascota</li><li>Recordatorio diario</li><li>Uso sin internet</li></ul><a class="boton chico claro" href="#inscripcion" data-elegir="Básico">Elegir Básico</a></div>
-        <div class="plan-caja elegido" data-plan="Pro"><h3>Pro</h3><b>Bs 30</b><span>al mes, Bs 1 por día</span><ul><li>Metas ilimitadas</li><li>Gastos recurrentes y varios ingresos</li><li>Alertas y reportes PDF o Excel</li><li>Más mascotas y escudos</li></ul><a class="boton chico" href="#inscripcion" data-elegir="Pro">Elegir Pro</a></div>
-        <div class="plan-caja" data-plan="Dúo"><h3>Dúo</h3><b>Bs 40</b><span>al mes por dos</span><ul><li>Dos cuentas Pro enlazadas</li><li>Para ahorrar en pareja</li></ul><a class="boton chico claro" href="#inscripcion" data-elegir="Dúo">Elegir Dúo</a></div>
-        <div class="plan-caja" data-plan="Gremios"><h3>Gremios</h3><b>Bs 60</b><span>al mes, hasta 5</span><ul><li>Hasta 5 miembros</li><li>Para amigos, colegas o gremios</li></ul><a class="boton chico claro" href="#inscripcion" data-elegir="Gremios">Elegir Gremios</a></div>
+    <div class="caja oferta">
+      <div>
+        <h2>Pruébala 30 días sin pagar</h2>
+        <ol class="e-pasos">
+          <li><b>Hoy</b>Envías el mensaje por WhatsApp y te damos el acceso.</li>
+          <li><b>30 días</b>Usas todo sin pagar, con ayuda por el mismo chat.</li>
+          <li><b>Día 25</b>Revisamos juntos los logros.</li>
+          <li><b>Día 31</b>Solo si quieres seguir, enviamos el QR.</li>
+        </ol>
+      </div>
+      <div class="precio-caja">
+        <p class="hoy"><b>Bs 0</b> durante 30 días</p>
+        <p class="luego">Después, plan Pro: <b>Bs 30</b> al mes, Bs 1 por día.</p>
+        <ul><li>Metas ilimitadas</li><li>Gastos recurrentes y varios ingresos</li><li>Alertas y reportes en PDF o Excel</li><li>Más mascotas y escudos de racha</li></ul>
+        <a class="boton cta ancho" data-cta data-mensaje="Hola, quiero mis 30 días gratis del piloto de TuMetaFin." href="https://wa.me/59165585528"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M8.5 8.2c.3 3.6 3.7 7 7.3 7.3l1.1-1.7-2.3-1.1-1 1c-1.3-.5-2.800-2-3.3-3.3l1-1-1.1-2.3Z" class="tubo"/></svg><span>Quiero mis 30 días gratis</span></a>
+        <p class="nota">Si prefieres algo básico, hay un plan de Bs 10 al mes con registro, historial, 1 meta y recordatorio diario.</p>
+        <p class="nota">¿Ya terminaste tus 30 días? <a data-pagar="Pro" href="https://wa.me/59165585528">Pide tu QR de pago</a>.</p>
       </div>
     </div>
   </section>
@@ -92,102 +113,27 @@
   <section class="banda sector" id="dudas">
     <div class="caja">
       <h2>Antes de decidir</h2>
-      <details class="duda"><summary>¿Tengo que pagar para entrar?</summary><p>No. Los primeros 30 días son gratis. Solo pagas si decides seguir.</p></details>
-      <details class="duda"><summary>¿Cómo se paga?</summary><p>En el piloto coordinamos por WhatsApp: te enviamos un QR y confirmamos tu pago por el mismo chat.</p></details>
-      <details class="duda"><summary>¿Qué pasa si no pago?</summary><p>Se pausa el registro de nuevos gastos y puedes seguir viendo tu historial.</p></details>
-      <details class="duda"><summary>¿Necesita internet?</summary><p>Puedes anotar sin internet.</p></details>
-      <details class="duda"><summary>¿Quién ve mis gastos?</summary><p>Cada persona accede solo a sus propios datos. No pedimos claves de tu banco.</p></details>
-      <details class="duda"><summary>¿En qué celular funciona?</summary><p>Es una app para Android.</p></details>
+      <details class="duda"><summary>¿Tengo que pagar para entrar?</summary><p>No. Los primeros 30 días son gratis y con todo Pro. Solo pagas si decides seguir.</p></details><details class="duda"><summary>¿Qué pasa cuando le doy al botón?</summary><p>Se abre WhatsApp con tu mensaje ya escrito. Lo envías y por ese chat te damos el acceso.</p></details><details class="duda"><summary>¿Es más difícil que el cuaderno?</summary><p>Anotar un gasto es elegir la categoría, escribir el monto y registrar. La app suma por ti.</p></details><details class="duda"><summary>¿Puedo sacar mis datos?</summary><p>Sí. Tu historial se exporta en PDF, Excel o CSV.</p></details><details class="duda"><summary>¿Me piden claves del banco?</summary><p>No pedimos claves de tu banco. Cada persona entra a su propia cuenta.</p></details><details class="duda"><summary>¿Qué pasa si después no pago?</summary><p>Se pausa el registro de nuevos gastos y puedes seguir viendo tu historial.</p></details><details class="duda"><summary>¿Necesita internet?</summary><p>Puedes anotar sin internet.</p></details><details class="duda"><summary>¿En qué celular funciona?</summary><p>Es una app para Android.</p></details>
+      <p>¿Otra duda? <a data-whats="Hola, tengo una pregunta sobre el piloto de TuMetaFin." href="https://wa.me/59165585528">Pregúntanos por WhatsApp</a>.</p>
     </div>
   </section>
 
-  <section class="banda cielo sector" id="inscripcion">
-    <div class="caja dos">
+  <section class="e-final sector" id="inscripcion">
+    <div class="caja">
+      <img src="../assets/img/inu.webp" width="760" height="742" loading="lazy" alt="Inu abrazando la moneda de TuMetaFin">
       <div>
-        <h2>Reserva tu lugar</h2>
-        <p>Completa tres datos y se abre WhatsApp con tu mensaje listo. Solo tienes que enviarlo.</p>
-        <p class="nota">Esta página no guarda tus datos: viajan únicamente en el mensaje que tú envías.</p>
+        <h2>El próximo fin de mes puedes saber a dónde fue cada boliviano</h2>
+        <a class="boton cta grande" data-cta data-mensaje="Hola, quiero mis 30 días gratis del piloto de TuMetaFin." href="https://wa.me/59165585528"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M8.5 8.2c.3 3.6 3.7 7 7.3 7.3l1.1-1.7-2.3-1.1-1 1c-1.3-.5-2.800-2-3.3-3.3l1-1-1.1-2.3Z" class="tubo"/></svg><span>Quiero empezar hoy</span></a>
+        <p class="micro">Hoy no pagas nada. Se abre WhatsApp con tu mensaje listo.</p>
       </div>
-      <form class="formulario" id="formulario">
-        <label>Tu nombre<input name="nombre" required autocomplete="given-name" maxlength="60"></label>
-        <label>Dónde vives<select name="ciudad"><option>El Alto</option><option>La Paz</option><option>Otra ciudad</option></select></label>
-        <label>Plan que te interesa<select name="plan" id="plan"><option>Básico</option><option selected>Pro</option><option>Dúo</option><option>Gremios</option></select></label>
-        <button class="boton whats" type="submit">Enviar mi inscripción por WhatsApp</button>
-        <p class="nota" style="margin:16px 0 0">¿Ya terminaste tus 30 días? <a id="pagar" href="#">Pide tu QR de pago</a>.</p>
-      </form>
     </div>
   </section>
+
+  <nav class="e-otras" aria-label="Otras formas de ahorrar"><div class="caja"><span>¿Vas a ahorrar de otra forma?</span><a data-otra href="../piloto/parejas/">En pareja</a><a data-otra href="../piloto/familia/">En familia</a><a data-otra href="../piloto/amigos/">Con amigos</a></div></nav>
 </main>
 <div id="pie"></div>
-<a class="boton whats flotante" data-whats="Hola, tengo una pregunta sobre el piloto de TuMetaFin." href="#">¿Dudas? WhatsApp</a>
+<div class="barra-fija" hidden><a class="boton cta ancho" data-cta data-mensaje="Hola, quiero mis 30 días gratis del piloto de TuMetaFin." href="https://wa.me/59165585528"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M8.5 8.2c.3 3.6 3.7 7 7.3 7.3l1.1-1.7-2.3-1.1-1 1c-1.3-.5-2.800-2-3.3-3.3l1-1-1.1-2.3Z" class="tubo"/></svg><span>Quiero mis 30 días gratis</span></a></div>
 <script src="../assets/sitio.js"></script>
-<script>
-(function () {
-  const PERFILES = {
-    persona: { plan: 'Pro', nombre: 'solo yo',
-      titular: 'Este mes vas a saber en qué se fue tu plata',
-      bajada: 'Entra al piloto: 30 días gratis con todo el plan Pro, anotando en segundos y con Inu cuidando tu racha.',
-      sintomas: ['Cobro y antes de fin de mes ya no sé en qué se fue.', 'Empiezo a anotar en el cuaderno y lo dejo.', 'Mi meta de ahorro siempre queda para el próximo mes.', 'Los gastos chicos se me escapan.'] },
-    pareja: { plan: 'Dúo', nombre: 'en pareja',
-      titular: 'Ahorren juntos sin preguntar quién puso más',
-      bajada: 'Entren al piloto: 30 días gratis, cada uno construyendo el hábito y con sus cuentas enlazadas.',
-      sintomas: ['No sabemos cuánto llevamos ahorrado.', 'Discutimos por quién gastó qué.', 'Uno anota y el otro no.', 'La meta que teníamos se fue olvidando.'] },
-    grupo: { plan: 'Gremios', nombre: 'en grupo',
-      titular: 'Que esta vez el viaje sí salga',
-      bajada: 'Anoten a su grupo en el piloto: hasta 5 personas, 30 días gratis, con rachas y retos.',
-      sintomas: ['Todos dicen «me apunto» y pocos juntan.', 'Nadie quiere cobrar a los demás.', 'No hay un monto claro por semana.', 'Cuando uno se atrasa, se desarma todo.'] }
-  };
-  const q = new URLSearchParams(location.search);
-  const canal = (q.get('canal') || 'directo').replace(/[^\wáéíóúñ-]/gi, '').slice(0, 30) || 'directo';
-  let perfil = PERFILES[q.get('perfil')] ? q.get('perfil') : 'persona';
-  const $ = (id) => document.getElementById(id);
-
-  function elegirPlan(plan) {
-    $('plan').value = plan;
-    document.querySelectorAll('.plan-caja').forEach((c) => {
-      const si = c.dataset.plan === plan;
-      c.classList.toggle('elegido', si);
-      c.querySelector('a').classList.toggle('claro', !si);
-    });
-  }
-
-  function mostrar() {
-    const p = PERFILES[perfil];
-    $('titular').textContent = p.titular;
-    $('bajada').textContent = p.bajada;
-    document.querySelectorAll('[data-perfil]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.perfil === perfil));
-    $('sintomas').innerHTML = p.sintomas.map((t) => `<label><input type="checkbox">${t}</label>`).join('');
-    $('diagnostico').hidden = true;
-    elegirPlan(p.plan);
-  }
-
-  document.querySelector('.pestanas').addEventListener('click', (e) => {
-    if (e.target.dataset.perfil) { perfil = e.target.dataset.perfil; mostrar(); }
-  });
-  $('sintomas').addEventListener('change', () => {
-    const n = $('sintomas').querySelectorAll(':checked').length;
-    $('diagnostico').hidden = n === 0;
-    $('diagnostico').firstElementChild.innerHTML = (n === 1
-      ? 'Marcaste una. Un mes anotando basta para ver de dónde viene.'
-      : `Marcaste ${n}. No es falta de voluntad: falta ver el dinero y un motivo para volver cada día.`) + ' <a href="#inscripcion">Empieza tus 30 días</a>.';
-  });
-  document.querySelectorAll('[data-elegir]').forEach((a) => a.addEventListener('click', () => elegirPlan(a.dataset.elegir)));
-  $('plan').addEventListener('change', (e) => elegirPlan(e.target.value));
-
-  $('formulario').addEventListener('submit', (e) => {
-    e.preventDefault();
-    const f = new FormData(e.target);
-    const nombre = String(f.get('nombre')).trim();
-    if (!nombre) { e.target.nombre.focus(); return; }
-    location.href = TMF.whats(`Hola, quiero entrar al piloto de TuMetaFin.\nNombre: ${nombre}\nCiudad: ${f.get('ciudad')}\nVamos a ahorrar: ${PERFILES[perfil].nombre}\nPlan que me interesa: ${f.get('plan')}\nCanal: ${canal}`);
-  });
-  $('pagar').addEventListener('click', (e) => {
-    e.preventDefault();
-    location.href = TMF.whats(`Hola, quiero pagar mi plan ${$('plan').value} de TuMetaFin. ¿Me envían el QR?\nCanal: ${canal}`);
-  });
-
-  mostrar();
-})();
-</script>
+<script src="../assets/embudo.js"></script>
 </body>
 </html>

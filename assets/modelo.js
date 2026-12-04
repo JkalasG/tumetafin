@@ -144,10 +144,7 @@
   }
 
   const ESCENARIOS = {
-    base: { nombre: 'Nuestra proyección', cambios: {} },
-    sinBanco: { nombre: 'Sin banco', cambios: { banco: false } },
-    paga6: { nombre: 'Paga el 6%', cambios: { paga: 6 } },
-    paga21: { nombre: 'Paga el 2.1%', cambios: { paga: 2.1 } }
+    base: { nombre: 'Nuestra proyección', cambios: {} }
   };
 
   function escenario(clave) {

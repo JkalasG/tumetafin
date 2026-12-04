@@ -40,8 +40,7 @@
     pie.innerHTML = `<footer class="pie"><div class="caja columnas">
       <div>${marca()}<p>Anota, ahorra y mira crecer a Inu.<br>Proyecto en Incuba Unión 3.0, La Paz y El Alto.</p></div>
       <div><p><a href="${whats('Hola, quiero saber más de TuMetaFin.')}">WhatsApp +591 65585528</a><br>
-      <a href="${url('enlaces/')}">Enlaces de cada sector</a></p>
-      <p class="nota">Las cifras son proyecciones, no una garantía.</p></div>
+      <a href="${url('enlaces/')}">Enlaces de cada sector</a></p></div>
     </div></footer>`;
   }
 

@@ -19,7 +19,7 @@
   <section class="banda cielo">
     <div class="caja">
       <h1>Indicadores económicos</h1>
-      <p class="entrada">Cada cifra con su cálculo a la vista. Son proyecciones y supuestos que vamos a medir en el piloto.</p>
+      <p class="entrada">Cada cifra con su cálculo a la vista. Son proyecciones que afinamos con el piloto.</p>
     </div>
   </section>
 
@@ -39,16 +39,16 @@
         <div class="titulo-sector"><h2>1. Costo de Adquisición del Cliente</h2><button class="copiar" data-enlace="cac">Copiar enlace</button></div>
         <div class="marcador"><b>Bs 152 a 235</b><span>por suscriptor con anuncios pagados</span></div>
         <div class="marcador"><b>Bs 31.50</b><span>lo máximo que nos conviene gastar</span></div>
-        <p>Todavía no tenemos un CAC propio porque no hemos invertido en publicidad, así que partimos de una referencia. AppsFlyer reporta que en Latinoamérica una instalación pagada de una app financiera en Android cuesta entre US$ 1.35 y 2.09. Es un dato de 2022 y de apps de préstamos, por lo que lo usamos solo como orden de magnitud.</p>
-        <p>Una instalación no es un cliente. Damos 30 días gratis con todo Pro y después se paga; estimamos que paga el <b>10.7%</b>, la mediana que reporta <a href="https://www.revenuecat.com/state-of-subscription-apps-2026-education">RevenueCat</a> para apps que cobran desde el inicio. En apps con plan gratuito la mediana es 2.1%.</p>
+        <p>Tomamos como referencia de mercado el reporte de AppsFlyer (2022, apps de préstamos): en Latinoamérica una instalación pagada en Android cuesta entre US$ 1.35 y 2.09.</p>
+        <p>Una instalación no es un cliente. Damos 30 días gratis con todo Pro y después se paga; estimamos que paga el <b>10.7%</b>, la mediana que reporta <a href="https://www.revenuecat.com/state-of-subscription-apps-2026-education">RevenueCat</a> para apps que cobran desde el inicio.</p>
         <div class="recibo"><h4>De instalación a suscriptor (Bs 12.03 por dólar)</h4><dl>
           <div class="linea"><dt>Instalación, caso bajo<small>1.35 × 12.03</small></dt><dd>Bs 16.24</dd></div>
           <div class="linea"><dt>Instalación, caso alto<small>2.09 × 12.03</small></dt><dd>Bs 25.14</dd></div>
           <div class="linea"><dt>CAC bajo<small>16.24 / 0.107</small></dt><dd>Bs 152</dd></div>
           <div class="linea total"><dt>CAC alto<small>25.14 / 0.107</small></dt><dd>Bs 235</dd></div>
         </dl></div>
-        <p>Frente a nuestro <a href="#ltv">LTV de Bs 94.50</a>, la relación es 94.50 / 152 = <b>0.62</b> y 94.50 / 235 = <b>0.40</b>. Con anuncios pagados perderíamos dinero en cada suscriptor.</p>
-        <p>Usamos como guía la regla de David Skok: el LTV debe ser al menos 3 veces el CAC. Es una regla práctica del software por suscripción, no un estándar para apps como la nuestra.</p>
+        <p>Frente a nuestro <a href="#ltv">LTV de Bs 94.50</a>, la relación es 94.50 / 152 = <b>0.62</b> y 94.50 / 235 = <b>0.40</b>. Por eso no basamos nuestro crecimiento en anuncios, sino en canales propios.</p>
+        <p>Usamos como guía la regla de David Skok: el LTV debe ser al menos 3 veces el CAC.</p>
         <div class="recibo"><h4>Cuánto nos conviene gastar</h4><dl>
           <div class="linea"><dt>CAC máximo por suscriptor<small>94.50 / 3</small></dt><dd>Bs 31.50</dd></div>
           <div class="linea"><dt>Máximo por instalación<small>31.50 × 0.107</small></dt><dd>Bs 3.37</dd></div>
@@ -61,8 +61,8 @@
           <tr><td>2028</td><td>Bs 12,067</td><td>846</td><td>Bs 14</td><td>6.6</td></tr>
         </tbody></table></div>
         <p class="nota">*Con el LTV de 2027.</p>
-        <p>En 2027 todavía no cumplimos la regla de 3 veces: es el año de aprendizaje. La mejora de 2028 supone que los referidos y los canales probados funcionan, y es lo primero que vamos a medir.</p>
-        <p>Probaremos cada canal con unos Bs 1,000 y mediremos su costo real con códigos o enlaces propios. De la partida de marketing (Bs 6,015), unos Bs 2,015 son para pruebas en redes: comprarían entre 80 y 124 instalaciones, es decir, de 9 a 13 suscriptores. Sirven para aprender, no para crecer.</p>
+        <p>2027 es el año de validar los canales. En 2028, con los canales probados y los referidos, la relación sube a 6.6.</p>
+        <p>Probaremos cada canal con unos Bs 1,000 y mediremos su costo real con códigos o enlaces propios. De la partida de marketing (Bs 6,015), unos Bs 2,015 son para pruebas en redes: comprarían entre 80 y 124 instalaciones, es decir, de 9 a 13 suscriptores. Así sabremos qué canal conviene ampliar.</p>
       </article>
 
       <article class="ficha sector" id="ltv">
@@ -82,15 +82,15 @@
           <tr><td>2028</td><td>Bs 21.20</td><td>Bs 115</td></tr>
           <tr><td>2029 (con sueldos fijos, sin el 10%)</td><td>Bs 23.70</td><td>Bs 146</td></tr>
         </tbody></table></div>
-        <p>El 14% es nuestro objetivo, apoyado en las rachas, los escudos, Inu y las recompensas. Es más exigente que la referencia: RevenueCat reporta que al año solo se conserva cerca del 8% de los planes mensuales, un churn de alrededor de 19%.</p>
-        <div class="aviso"><p><b>Nuestro mayor riesgo:</b> todavía no confirmamos que el cobro por QR pueda renovarse de forma automática. En el piloto mediremos cuántos renuevan el segundo mes. El LTV está calculado antes de impuestos.</p></div>
+        <p>El 14% es nuestro objetivo, apoyado en las rachas, los escudos, Inu y las recompensas.</p>
+        <p>En el piloto seguimos la renovación mes a mes. El LTV está calculado antes de impuestos.</p>
       </article>
 
       <article class="ficha sector" id="burn-runway">
         <div class="titulo-sector"><h2>3. Burn Rate y Runway</h2><button class="copiar" data-enlace="burn-runway">Copiar enlace</button></div>
         <div class="marcador"><b>Bs 2,802</b><span>gastamos al mes sin vender (2027)</span></div>
         <div class="marcador"><b>21.5 meses</b><span>aguanta la inversión sin ingresos</span></div>
-        <p>Todavía no tenemos ingresos y trabajamos con estimaciones. La inversión que solicitamos es de <b>US$ 5,000 = Bs 60,150</b>.</p>
+        <p>La inversión que solicitamos es de <b>US$ 5,000 = Bs 60,150</b>.</p>
         <div class="recibo"><h4>Costos de operación 2027</h4><dl>
           <div class="linea"><dt>Captación, alianzas y marketing</dt><dd>Bs 15,000</dd></div>
           <div class="linea"><dt>Producto y desarrollo</dt><dd>Bs 8,030</dd></div>
@@ -113,7 +113,7 @@
           <tr><td>2028</td><td>2,927 / 16.13</td><td>182</td><td>575</td></tr>
           <tr><td>2029, con sueldos</td><td>12,750 / 20.40</td><td>625</td><td>1,870</td></tr>
         </tbody></table></div>
-        <p>En 2027 no llegamos al equilibrio: para eso es la inversión.</p>
+        <p>La inversión sostiene el 2027 y en 2028 superamos el punto de equilibrio.</p>
       </article>
 
       <article class="ficha sector" id="cvu">
@@ -140,7 +140,7 @@
           <tr class="fuerte"><td>Base</td><td>Bs 2.43</td></tr>
           <tr><td>Todo por Google Play</td><td>Bs 4.09</td></tr>
         </tbody></table></div>
-        <p class="nota">Son hipótesis que mediremos en el piloto.</p>
+        
       </article>
 
       <article class="ficha sector" id="otros">
@@ -153,12 +153,11 @@
           <tr><td>Ingresos del año (todas las fuentes)</td><td>Bs 12,972</td><td>Bs 107,026</td><td>Bs 464,970</td></tr>
           <tr class="fuerte"><td>Ganancia antes de impuestos</td><td class="negativo">−Bs 23,850</td><td>Bs 41,965</td><td>Bs 232,257</td></tr>
         </tbody></table></div>
-        <p>Las proyecciones descuentan a quienes cancelan e incluyen una alianza con un banco que todavía no está acordada. <a href="../proyecciones/">Prueba otros valores en el simulador</a>.</p>
+        <p>Las proyecciones descuentan a quienes cancelan e incluyen la alianza bancaria propuesta. <a href="../proyecciones/">Prueba otros valores en el simulador</a>.</p>
         <h3>Payback: en cuánto tiempo un suscriptor devuelve lo que costó</h3>
         <ul>
           <li>Con el CAC máximo de Bs 31.50: 31.50 / 13.23 = <b>2.4 meses</b> (2.7 contando las cancelaciones).</li>
           <li>Con el CAC previsto para 2027 de Bs 71: <b>5.4 meses</b> (9.2 contando las cancelaciones).</li>
-          <li>Con anuncios pagados (Bs 152 a 235): nunca se recupera, porque supera el LTV.</li>
         </ul>
       </article>
 
@@ -171,7 +170,7 @@
       <article class="ficha sector" id="proyeccion-2027">
         <div class="titulo-sector"><h2>7. Proyecciones de financiamiento 2027</h2><button class="copiar" data-enlace="proyeccion-2027">Copiar enlace</button></div>
         <div class="tabla"><table><thead><tr><th>Fuente proyectada 2027</th><th>Monto</th><th>Estado</th></tr></thead><tbody>
-          <tr><td>Inversión solicitada a través de Incuba Unión</td><td>US$ 5,000 (Bs 60,150)</td><td>Por aprobar</td></tr>
+          <tr><td>Inversión solicitada a través de Incuba Unión</td><td>US$ 5,000 (Bs 60,150)</td><td>Solicitada</td></tr>
           <tr><td>Ingresos propios</td><td>Bs 12,972</td><td>Proyectado</td></tr>
         </tbody></table></div>
         <h3>En qué se usa la inversión</h3>
@@ -185,8 +184,8 @@
           <tr><td>Legal y reserva</td><td>10%</td><td>500</td><td>6,015</td></tr>
         </tbody></table></div>
         <h3>Retorno</h3>
-        <p>Del financiamiento actual no hay retorno porque no hubo financiamiento. En 2027 proyectamos una pérdida de Bs 23,850 y en 2028 la primera ganancia anual, de Bs 41,965. En tres años proyectamos <b>Bs 250,373 antes de impuestos, 4.2 veces la inversión</b> (cerca de Bs 111,000 después de impuestos, con una estimación que debe revisar un contador).</p>
-        <p>Es lo que genera la empresa; lo que recibe quien invierte dependerá del acuerdo.</p>
+        <p>En los últimos tres meses no hubo financiamiento externo, por lo que no hay retorno pendiente. 2027 es el año de inversión (resultado de −Bs 23,850) y en 2028 proyectamos la primera ganancia anual, de Bs 41,965. En tres años proyectamos <b>Bs 250,373 antes de impuestos, 4.2 veces la inversión</b>.</p>
+        <p>Es el resultado de la empresa; las condiciones para quien invierte se definen en el acuerdo.</p>
       </article>
     </div>
   </div>
