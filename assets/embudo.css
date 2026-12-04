@@ -14,7 +14,6 @@
 /* Cabecera: se queda arriba */
 .e-cab { position: sticky; top: 0; z-index: 30; background: var(--fondo); padding: 10px 0 12px; }
 .e-cab .caja { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.e-cab .marca { color: var(--letra); }
 .embudo .sector { scroll-margin-top: 70px; }
 
 /* Primera pantalla: titular, propuesta, botón, prueba e imagen */

@@ -68,14 +68,14 @@ li { margin-bottom: .35em; }
 /* Cabecera y mapa de niveles */
 .cabecera { background: var(--blanco); border-bottom: 2px solid var(--linea); }
 .cabecera .arriba { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 12px 0; }
-.marca { display: inline-flex; align-items: center; gap: 10px; font: 800 1.55rem/1 var(--titular); color: var(--bosque); text-decoration: none; }
-.marca img { width: 46px; height: 46px; }
+.marca { display: inline-flex; align-items: center; }
+.marca img { width: auto; height: 56px; }
 .mapa { overflow-x: auto; scrollbar-width: thin; }
 .mapa ol { list-style: none; display: flex; margin: 0 auto; padding: 6px 0 10px; max-width: none; min-width: 640px; }
 .mapa li { flex: 1; position: relative; margin: 0; text-align: center; }
 .mapa li::before { content: ""; position: absolute; top: 15px; left: -50%; width: 100%; border-top: 3px dashed var(--linea); }
 .mapa li:first-child::before { display: none; }
-.mapa a { position: relative; display: inline-flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: var(--suave); font: 600 .95rem/1.2 var(--titular); }
+.mapa a { position: relative; z-index: 1; display: inline-flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: var(--suave); font: 600 .95rem/1.2 var(--titular); }
 .mapa i { width: 32px; height: 32px; border-radius: 50%; background: var(--blanco); border: 3px solid var(--linea); }
 .mapa a:hover i { border-color: var(--moneda); background: var(--moneda-clara); }
 .mapa a[aria-current="page"] { color: var(--bosque); font-weight: 800; }
@@ -85,7 +85,6 @@ li { margin-bottom: .35em; }
 .pie { background: var(--bosque-hondo); color: #cfe6dc; padding: 44px 0 90px; font-size: .95rem; }
 .pie a { color: var(--moneda-clara); }
 .pie .columnas { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 26px; }
-.pie .marca { color: var(--blanco); }
 .pie .nota { color: #a9cabd; }
 
 /* Sectores con enlace propio */
@@ -286,8 +285,7 @@ details.duda p { margin: 10px 0 0; }
   .lienzo { grid-template-columns: 1fr; }
   .telefonos figure:nth-child(2) { translate: none; }
   .cabecera .boton { font-size: .85rem; padding: .45em .7em; }
-  .marca { font-size: 1.25rem; }
-  .marca img { width: 38px; height: 38px; }
+  .marca img { height: 46px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

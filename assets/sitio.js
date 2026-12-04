@@ -16,7 +16,7 @@
 
   const whats = (mensaje) => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(mensaje);
   const url = (ruta) => (raiz + ruta) || './';
-  const marca = () => `<a class="marca" href="${url('')}"><img src="${raiz}assets/img/moneda.png" alt="" width="46" height="46">TuMetaFin</a>`;
+  const marca = (logo = 'logo') => `<a class="marca" href="${url('')}"><img src="${raiz}assets/img/${logo}.png" alt="TuMetaFin, alcanza tus metas" width="163" height="56"></a>`;
 
   const cabecera = document.getElementById('cabecera');
   if (cabecera) {
@@ -38,7 +38,7 @@
     pie.innerHTML = `<footer class="pie"><div class="caja"><p>TuMetaFin. Proyecto en Incuba Unión 3.0, La Paz y El Alto.<br><a href="${whats('Hola, quiero saber más de TuMetaFin.')}">WhatsApp +591 65585528</a></p></div></footer>`;
   } else if (pie) {
     pie.innerHTML = `<footer class="pie"><div class="caja columnas">
-      <div>${marca()}<p>Anota, ahorra y mira crecer a Inu.<br>Proyecto en Incuba Unión 3.0, La Paz y El Alto.</p></div>
+      <div>${marca('logo-oscuro')}<p>Anota, ahorra y mira crecer a Inu.<br>Proyecto en Incuba Unión 3.0, La Paz y El Alto.</p></div>
       <div><p><a href="${whats('Hola, quiero saber más de TuMetaFin.')}">WhatsApp +591 65585528</a><br>
       <a href="${url('enlaces/')}">Enlaces de cada sector</a></p></div>
     </div></footer>`;
