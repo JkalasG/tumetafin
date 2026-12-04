@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyección 2027 a 2029 de TuMetaFin, con simulador</title>
+  <meta name="description" content="Ingresos, ganancia y caja de TuMetaFin para 2027, 2028 y 2029. Cambia los valores y mira cada cálculo.">
+  <meta property="og:image" content="../assets/img/compartir.jpg">
+  <meta name="theme-color" content="#14503c">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Baloo+2:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body data-pagina="proyecciones" data-raiz="../">
+<div id="cabecera"></div>
+<main>
+  <section class="banda bosque sector" id="resumen">
+    <div class="caja">
+      <div class="titulo-sector"><h1>Tres años: 2027, 2028 y 2029</h1><button class="copiar" data-enlace="resumen">Copiar enlace</button></div>
+      <p class="entrada" id="frase" aria-live="polite"></p>
+      <div class="anios" id="tarjetas"></div>
+      <p class="nota" style="margin-top:18px">Antes de impuestos. Es una proyección, no una garantía. Incluye comercios y un banco aliado que todavía no tienen convenio.</p>
+    </div>
+  </section>
+
+  <section class="banda sector" id="simulador">
+    <div class="caja">
+      <div class="titulo-sector"><h2>Mueve los valores</h2><button class="copiar" data-enlace="simulador">Copiar enlace</button></div>
+      <div class="escenarios" id="escenarios" role="group" aria-label="Escenarios"></div>
+      <div class="simulador">
+        <form class="controles" id="controles" aria-label="Supuestos editables"></form>
+        <div>
+          <div id="marcadores" aria-live="polite"></div>
+          <div id="avisos"></div>
+          <div class="grafico" id="g-ganancia"></div>
+          <div class="grafico" id="g-caja"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="banda blanca sector" id="2027"><div class="caja" data-anio="0"></div></section>
+  <section class="banda cielo sector" id="2028"><div class="caja" data-anio="1"></div></section>
+  <section class="banda blanca sector" id="2029"><div class="caja" data-anio="2"></div></section>
+
+  <section class="banda sector" id="calculos">
+    <div class="caja">
+      <div class="titulo-sector"><h2>Cómo se calcula, mes por mes</h2><button class="copiar" data-enlace="calculos">Copiar enlace</button></div>
+      <p>Elige un mes y mira cada operación con los valores que tienes puestos arriba.</p>
+      <p style="max-width:260px"><label for="mes">Mes</label><select id="mes"></select></p>
+      <div class="por-anio"><div id="paso-ingresos"></div><div id="paso-costos"></div></div>
+      <div class="aviso"><p><b>Por qué se usa el mes anterior:</b> quien se registra pasa primero 30 días gratis. Recién paga al mes siguiente. El primer cobro es en marzo de 2027.</p></div>
+      <h3>Los indicadores</h3>
+      <ul>
+        <li><b>Costo variable unitario</b> = comisión de cobro + soporte y servidor de un suscriptor.</li>
+        <li><b>LTV</b> = (precio − costo variable − 10% de socios) / cancelación mensual.</li>
+        <li><b>Punto de equilibrio</b> = costos fijos del mes / (precio − costo variable − 10% de socios). Cuando hay sueldos, se suman a los fijos y ya no se resta el 10%.</li>
+        <li><b>CAC de canales propios</b> = presupuesto de captación y marketing del año / registros propios × porcentaje que paga.</li>
+        <li><b>Caja</b> = caja anterior + ganancia del mes. Empieza con la inversión.</li>
+        <li><b>Sueldos:</b> empiezan el primer mes en que lo que queda, después de costos variables y operación, alcanza para pagarlos, y ya no paran.</li>
+      </ul>
+      <details class="duda" style="max-width:none"><summary>Ver la tabla de los 36 meses</summary><div class="tabla"><table class="num" id="t-meses"></table></div></details>
+    </div>
+  </section>
+</main>
+<div id="pie"></div>
+<script src="../assets/modelo.js"></script>
+<script src="../assets/graficos.js"></script>
+<script src="../assets/sitio.js"></script>
+<script src="../assets/simulador.js"></script>
+</body>
+</html>

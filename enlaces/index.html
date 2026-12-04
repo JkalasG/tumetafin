@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Enlaces por sector de TuMetaFin</title>
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Baloo+2:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body data-raiz="../">
+<div id="cabecera"></div>
+<main class="banda">
+  <div class="caja">
+    <h1>Enlaces por sector</h1>
+    <p>Cada respuesta del entregable tiene su propia dirección. Escribe tu dominio y copia.</p>
+    <p style="max-width:460px"><label for="dominio">Tu dominio</label><input id="dominio" type="url"></p>
+    <p class="fila"><button class="boton" id="todos" type="button">Copiar toda la lista</button></p>
+    <div class="tabla"><table id="lista"></table></div>
+  </div>
+</main>
+<div id="pie"></div>
+<script src="../assets/sitio.js"></script>
+<script>
+(function () {
+  const LISTA = [
+    ['1. Costo de Adquisición del Cliente', 'indicadores/#cac'],
+    ['2. Valor del Tiempo de Vida del Cliente', 'indicadores/#ltv'],
+    ['3. Burn Rate y Runway', 'indicadores/#burn-runway'],
+    ['4. Costo Variable Unitario', 'indicadores/#cvu'],
+    ['5. Otros indicadores', 'indicadores/#otros'],
+    ['6. Fuentes de financiamiento', 'indicadores/#financiamiento'],
+    ['7. Proyecciones de financiamiento', 'indicadores/#proyeccion-2027'],
+    ['Canvas: socios clave', 'canvas/#socios'],
+    ['Canvas: actividades clave', 'canvas/#actividades'],
+    ['Canvas: propuesta de valor', 'canvas/#valor'],
+    ['Canvas: relaciones con clientes', 'canvas/#relaciones'],
+    ['Canvas: segmentos de cliente', 'canvas/#segmentos'],
+    ['Canvas: recursos clave', 'canvas/#recursos'],
+    ['Canvas: canales', 'canvas/#canales'],
+    ['Canvas: estructura de costos', 'canvas/#costos'],
+    ['Canvas: fuentes de ingresos', 'canvas/#ingresos'],
+    ['Cómo ganamos', 'negocios/#como-ganamos'],
+    ['Aliados: bancos', 'negocios/#bancos'],
+    ['Aliados: neobancos', 'negocios/#neobancos'],
+    ['Aliados: comercios', 'negocios/#comercios'],
+    ['Aliados: universidades', 'negocios/#universidades'],
+    ['Aliados: empresas', 'negocios/#empresas'],
+    ['Para quién: personas', 'para-quien/#personas'],
+    ['Para quién: parejas', 'para-quien/#parejas'],
+    ['Para quién: grupos', 'para-quien/#grupos'],
+    ['Proyección: resumen de 3 años', 'proyecciones/#resumen'],
+    ['Proyección: simulador', 'proyecciones/#simulador'],
+    ['Proyección 2027', 'proyecciones/#2027'],
+    ['Proyección 2028', 'proyecciones/#2028'],
+    ['Proyección 2029', 'proyecciones/#2029'],
+    ['Proyección: cálculos', 'proyecciones/#calculos'],
+    ['Landing del piloto', 'piloto/']
+  ];
+  const campo = document.getElementById('dominio');
+  campo.value = location.protocol.startsWith('http') ? new URL('../', location.href).href : 'https://tumetafin.com/';
+  const completa = (ruta) => campo.value.trim().replace(/\/*$/, '/') + ruta;
+  function pintar() {
+    const t = document.getElementById('lista');
+    t.innerHTML = '<thead><tr><th>Sector</th><th>Dirección</th><th></th></tr></thead><tbody></tbody>';
+    LISTA.forEach(([nombre, ruta]) => {
+      const tr = t.tBodies[0].insertRow();
+      tr.insertCell().textContent = nombre;
+      const a = document.createElement('a');
+      a.href = '../' + ruta.replace(/\/(?=(#|$))/, location.protocol === 'file:' ? '/index.html' : '/');
+      a.textContent = completa(ruta); a.target = '_blank';
+      tr.insertCell().appendChild(a);
+      const b = document.createElement('button');
+      b.className = 'copiar'; b.type = 'button'; b.textContent = 'Copiar';
+      b.onclick = () => TMF.copiarTexto(completa(ruta), b);
+      tr.insertCell().appendChild(b);
+    });
+  }
+  campo.addEventListener('input', pintar);
+  document.getElementById('todos').addEventListener('click', (e) =>
+    TMF.copiarTexto(LISTA.map(([n, r]) => `${n}: ${completa(r)}`).join('\n'), e.target));
+  pintar();
+})();
+</script>
+</body>
+</html>

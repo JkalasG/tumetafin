@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Negocios y aliados de TuMetaFin: bancos, comercios y más</title>
+  <meta name="description" content="Cómo gana TuMetaFin y qué gana cada aliado: bancos, neobancos, comercios, universidades y empresas.">
+  <meta property="og:image" content="../assets/img/compartir.jpg">
+  <meta name="theme-color" content="#14503c">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Baloo+2:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body data-pagina="negocios" data-raiz="../">
+<div id="cabecera"></div>
+<main>
+  <section class="banda cielo sector" id="como-ganamos">
+    <div class="caja">
+      <div class="titulo-sector"><h1>Cómo ganamos</h1><button class="copiar" data-enlace="como-ganamos">Copiar enlace</button></div>
+      <p class="entrada">Tres fuentes. Cada una paga solo cuando recibe algo a cambio.</p>
+      <div class="fuentes">
+        <div><h3>Las personas</h3><b class="precio">Bs 10 a 60</b><p>al mes, después de 30 días gratis. Básico, Pro, Dúo y Gremios.</p></div>
+        <div><h3>Los comercios</h3><b class="precio">8% + cuota</b><p>de cada compra canjeada, más una cuota mensual por promocionarse.</p></div>
+        <div><h3>El banco aliado</h3><b class="precio">Bs 15</b><p>por cada cuenta de ahorro que se abra desde la app, con permiso del usuario.</p></div>
+      </div>
+      <div class="dos" style="margin-top:44px">
+        <div class="grafico" id="g-fuentes"></div>
+        <div>
+          <h3>Ingresos proyectados por fuente</h3>
+          <div class="tabla"><table class="num" id="t-fuentes"></table></div>
+          <p class="nota">Proyección antes de impuestos. Incluye comercios y un banco con los que todavía no hay convenio. <a href="../proyecciones/">Cambiar los supuestos</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="banda bosque sector" id="bancos">
+    <div class="caja">
+      <div class="titulo-sector"><h2>Bancos: el aliado que más puede crecer con nosotros</h2><button class="copiar" data-enlace="bancos">Copiar enlace</button></div>
+      <p class="entrada">Un banco quiere cuentas que se usen. Nosotros trabajamos el hábito de poner plata en una meta.</p>
+      <span class="estado">Alianza que buscamos, todavía sin convenio</span>
+      <h3>Banco Unión</h3>
+      <div class="trato">
+        <div><h4>Qué gana el banco</h4><ul><li>Nuevos ahorristas.</li><li>Cuentas de ahorro más activas.</li><li>Una forma práctica de cumplir con la educación financiera que la Ley de Servicios Financieros exige a las entidades.</li></ul></div>
+        <div><h4>Qué ganamos nosotros</h4><ul><li>Un socio que se integra como un miembro más del equipo.</li><li>Llegar a sus clientes.</li><li>Bs 15 por cada cuenta abierta desde la app (propuesta).</li></ul></div>
+      </div>
+      <ol class="camino">
+        <li><b>La meta</b>La persona crea una meta en TuMetaFin.</li>
+        <li><b>El permiso</b>Decide si quiere abrir una cuenta de ahorro.</li>
+        <li><b>La cuenta</b>La abre en el banco aliado desde la app.</li>
+        <li><b>El pago</b>El banco paga solo por esa cuenta efectiva.</li>
+      </ol>
+      <h3 style="margin-top:40px">Cobro por QR</h3>
+      <p>Aparte de la alianza, evaluamos qué banco ofrece la API más fácil para cobrar los planes. Revisando requisitos, hoy Banco Económico parece el más simple, y seguimos comparando otros.</p>
+      <p class="fila"><a class="boton" data-whats="Hola, represento a una entidad financiera y quiero conversar sobre una alianza con TuMetaFin." href="#">Conversemos una alianza</a></p>
+    </div>
+  </section>
+
+  <section class="banda blanca sector" id="neobancos">
+    <div class="caja">
+      <div class="titulo-sector"><h2>Neobancos y otras entidades financieras</h2><button class="copiar" data-enlace="neobancos">Copiar enlace</button></div>
+      <div class="trato">
+        <div style="background:var(--niebla)"><h4>Qué ganan</h4><p>Clientes interesados en ahorrar y cuentas más activas, pagando solo por los referidos efectivos.</p></div>
+        <div><h4>Cómo se integran</h4><p>Las metas de cada usuario se vinculan con sus cuentas, siempre con su permiso.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="banda cielo sector" id="comercios">
+    <div class="caja dos">
+      <div>
+        <div class="titulo-sector"><h2>Comercios y marcas</h2><button class="copiar" data-enlace="comercios">Copiar enlace</button></div>
+        <p>Publican un descuento que se vuelve premio. El usuario lo gana cumpliendo sus metas y lo canjea con un código. El comercio atrae clientes, vende más y mide cuántos canjearon.</p>
+        <p class="nota">Los descuentos llegan cuando sumemos negocios aliados; el piloto con ellos está previsto desde septiembre de 2027.</p>
+        <p><a class="boton" data-whats="Hola, tengo un negocio y quiero ser aliado de TuMetaFin." href="#">Quiero sumar mi negocio</a></p>
+      </div>
+      <div class="recibo"><h4>Una compra canjeada (ejemplo)</h4><dl>
+        <div class="linea"><dt>El cliente compra con su código</dt><dd>Bs 60.00</dd></div>
+        <div class="linea"><dt>Comisión para TuMetaFin, 8%</dt><dd>Bs 4.80</dd></div>
+        <div class="linea"><dt>Cuota mensual por promocionarse<small>Bs 100 en 2027, 150 en 2028 y 200 en 2029</small></dt><dd>según el año</dd></div>
+        <div class="linea total"><dt>Si nadie compra, no hay comisión</dt><dd>Bs 0</dd></div>
+      </dl></div>
+    </div>
+  </section>
+
+  <section class="banda blanca sector" id="universidades">
+    <div class="caja">
+      <div class="titulo-sector"><h2>Universidades</h2><button class="copiar" data-enlace="universidades">Copiar enlace</button></div>
+      <p>Reciben una herramienta práctica de educación financiera para sus estudiantes, un piloto sin costo y oportunidades de investigación y proyectos. A nosotros nos dan un lugar para retos de ahorro entre carreras.</p>
+      <p><a class="boton claro" data-whats="Hola, quiero un piloto de TuMetaFin en mi universidad." href="#">Pedir un piloto</a></p>
+    </div>
+  </section>
+
+  <section class="banda cielo sector" id="empresas">
+    <div class="caja">
+      <div class="titulo-sector"><h2>Empresas</h2><button class="copiar" data-enlace="empresas">Copiar enlace</button></div>
+      <p>Ofrecen a su personal un beneficio que ayuda a reducir el estrés por dinero y promueve el ahorro sin exponer los gastos de cada trabajador. Es una etapa posterior de nuestro plan.</p>
+      <p><a class="boton claro" data-whats="Hola, quiero conocer TuMetaFin como beneficio para mi empresa." href="#">Conocer el beneficio</a></p>
+    </div>
+  </section>
+</main>
+<div id="pie"></div>
+<script src="../assets/modelo.js"></script>
+<script src="../assets/graficos.js"></script>
+<script src="../assets/sitio.js"></script>
+<script>
+(function () {
+  const r = Modelo.calcular(Modelo.escenario('base'));
+  const claves = [['suscripciones', 'Suscripciones', '#0a8f5c'], ['comercios', 'Comercios', '#d9820f'], ['pagosBanco', 'Banco', '#3a78c2']];
+  const filas = r.anios.map((a) => ({ nombre: a.anio, suscripciones: a.suscripciones, comercios: a.canjes + a.cuotas, pagosBanco: a.pagosBanco }));
+  Graficos.apiladas(document.getElementById('g-fuentes'), filas, claves);
+  const f = Graficos.bs;
+  document.getElementById('t-fuentes').innerHTML =
+    '<thead><tr><th>Fuente</th>' + r.anios.map((a) => `<th>${a.anio}</th>`).join('') + '</tr></thead><tbody>' +
+    claves.map(([k, n]) => `<tr><td>${n}</td>${filas.map((x) => `<td>${f(x[k])}</td>`).join('')}</tr>`).join('') +
+    `<tr class="fuerte"><td>Total</td>${r.anios.map((a) => `<td>${f(a.ingresos)}</td>`).join('')}</tr></tbody>`;
+})();
+</script>
+</body>
+</html>

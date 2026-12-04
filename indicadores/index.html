@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Indicadores económicos de TuMetaFin: CAC, LTV, burn rate y CVu</title>
+  <meta name="description" content="CAC, LTV, burn rate y runway, costo variable unitario, otros indicadores y financiamiento de TuMetaFin.">
+  <meta property="og:image" content="../assets/img/compartir.jpg">
+  <meta name="theme-color" content="#14503c">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Baloo+2:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body data-pagina="indicadores" data-raiz="../">
+<div id="cabecera"></div>
+<main>
+  <section class="banda cielo">
+    <div class="caja">
+      <h1>Indicadores económicos</h1>
+      <p class="entrada">Cada cifra con su cálculo a la vista. Son proyecciones y supuestos que vamos a medir en el piloto.</p>
+    </div>
+  </section>
+
+  <div class="caja con-indice">
+    <nav class="indice" aria-label="Indicadores">
+      <a href="#cac">1. Costo de adquisición (CAC)</a>
+      <a href="#ltv">2. Valor del cliente (LTV)</a>
+      <a href="#burn-runway">3. Burn rate y runway</a>
+      <a href="#cvu">4. Costo variable unitario</a>
+      <a href="#otros">5. Otros indicadores</a>
+      <a href="#financiamiento">6. Financiamiento recibido</a>
+      <a href="#proyeccion-2027">7. Financiamiento 2027</a>
+    </nav>
+
+    <div>
+      <article class="ficha sector" id="cac">
+        <div class="titulo-sector"><h2>1. Costo de Adquisición del Cliente</h2><button class="copiar" data-enlace="cac">Copiar enlace</button></div>
+        <div class="marcador"><b>Bs 152 a 235</b><span>por suscriptor con anuncios pagados</span></div>
+        <div class="marcador"><b>Bs 31.50</b><span>lo máximo que nos conviene gastar</span></div>
+        <p>Todavía no tenemos un CAC propio porque no hemos invertido en publicidad, así que partimos de una referencia. AppsFlyer reporta que en Latinoamérica una instalación pagada de una app financiera en Android cuesta entre US$ 1.35 y 2.09. Es un dato de 2022 y de apps de préstamos, por lo que lo usamos solo como orden de magnitud.</p>
+        <p>Una instalación no es un cliente. Damos 30 días gratis con todo Pro y después se paga; estimamos que paga el <b>10.7%</b>, la mediana que reporta <a href="https://www.revenuecat.com/state-of-subscription-apps-2026-education">RevenueCat</a> para apps que cobran desde el inicio. En apps con plan gratuito la mediana es 2.1%.</p>
+        <div class="recibo"><h4>De instalación a suscriptor (Bs 12.03 por dólar)</h4><dl>
+          <div class="linea"><dt>Instalación, caso bajo<small>1.35 × 12.03</small></dt><dd>Bs 16.24</dd></div>
+          <div class="linea"><dt>Instalación, caso alto<small>2.09 × 12.03</small></dt><dd>Bs 25.14</dd></div>
+          <div class="linea"><dt>CAC bajo<small>16.24 / 0.107</small></dt><dd>Bs 152</dd></div>
+          <div class="linea total"><dt>CAC alto<small>25.14 / 0.107</small></dt><dd>Bs 235</dd></div>
+        </dl></div>
+        <p>Frente a nuestro <a href="#ltv">LTV de Bs 94.50</a>, la relación es 94.50 / 152 = <b>0.62</b> y 94.50 / 235 = <b>0.40</b>. Con anuncios pagados perderíamos dinero en cada suscriptor.</p>
+        <p>Usamos como guía la regla de David Skok: el LTV debe ser al menos 3 veces el CAC. Es una regla práctica del software por suscripción, no un estándar para apps como la nuestra.</p>
+        <div class="recibo"><h4>Cuánto nos conviene gastar</h4><dl>
+          <div class="linea"><dt>CAC máximo por suscriptor<small>94.50 / 3</small></dt><dd>Bs 31.50</dd></div>
+          <div class="linea"><dt>Máximo por instalación<small>31.50 × 0.107</small></dt><dd>Bs 3.37</dd></div>
+          <div class="linea total"><dt>Usuarios que pueden venir de anuncios<small>3.37 / 25.14 y 3.37 / 16.24</small></dt><dd>13% a 21%</dd></div>
+        </dl></div>
+        <h3>Nuestro plan para conseguirlos</h3>
+        <p>El resto debe llegar por universidades, códigos QR en negocios, ferias, gremios y referidos.</p>
+        <div class="tabla"><table class="num"><thead><tr><th>Año</th><th>Captación y marketing</th><th>Pagadores por canales propios</th><th>CAC</th><th>LTV / CAC*</th></tr></thead><tbody>
+          <tr><td>2027</td><td>Bs 15,000</td><td>211</td><td>Bs 71</td><td>1.3</td></tr>
+          <tr><td>2028</td><td>Bs 12,067</td><td>846</td><td>Bs 14</td><td>6.6</td></tr>
+        </tbody></table></div>
+        <p class="nota">*Con el LTV de 2027.</p>
+        <p>En 2027 todavía no cumplimos la regla de 3 veces: es el año de aprendizaje. La mejora de 2028 supone que los referidos y los canales probados funcionan, y es lo primero que vamos a medir.</p>
+        <p>Probaremos cada canal con unos Bs 1,000 y mediremos su costo real con códigos o enlaces propios. De la partida de marketing (Bs 6,015), unos Bs 2,015 son para pruebas en redes: comprarían entre 80 y 124 instalaciones, es decir, de 9 a 13 suscriptores. Sirven para aprender, no para crecer.</p>
+      </article>
+
+      <article class="ficha sector" id="ltv">
+        <div class="titulo-sector"><h2>2. Valor del Tiempo de Vida del Cliente</h2><button class="copiar" data-enlace="ltv">Copiar enlace</button></div>
+        <div class="marcador"><b>Bs 94.50</b><span>deja cada suscriptor en toda su vida (2027)</span></div>
+        <div class="marcador"><b>7.1 meses</b><span>paga en promedio</span></div>
+        <div class="recibo"><h4>Un suscriptor en 2027</h4><dl>
+          <div class="linea"><dt>Precio promedio al mes</dt><dd>Bs 17.40</dd></div>
+          <div class="linea"><dt>Comisión de cobro y atención<small>costo variable unitario</small></dt><dd>- 2.43</dd></div>
+          <div class="linea"><dt>10% de las ventas para los dos socios</dt><dd>- 1.74</dd></div>
+          <div class="linea"><dt><b>Contribución al mes</b></dt><dd><b>Bs 13.23</b></dd></div>
+          <div class="linea total"><dt>LTV<small>13.23 / 0.14</small></dt><dd>Bs 94.50</dd></div>
+        </dl></div>
+        <p>Usamos una cancelación (churn) de <b>14% mensual</b>: de cada 100 suscriptores, 14 dejan de pagar cada mes. Un suscriptor paga en promedio 1 / 0.14 = 7.1 meses.</p>
+        <div class="tabla"><table class="num"><thead><tr><th>Año</th><th>Precio promedio</th><th>LTV</th></tr></thead><tbody>
+          <tr><td>2027</td><td>Bs 17.40</td><td>Bs 94.50</td></tr>
+          <tr><td>2028</td><td>Bs 21.20</td><td>Bs 115</td></tr>
+          <tr><td>2029 (con sueldos fijos, sin el 10%)</td><td>Bs 23.70</td><td>Bs 146</td></tr>
+        </tbody></table></div>
+        <p>El 14% es nuestro objetivo, apoyado en las rachas, los escudos, Inu y las recompensas. Es más exigente que la referencia: RevenueCat reporta que al año solo se conserva cerca del 8% de los planes mensuales, un churn de alrededor de 19%.</p>
+        <div class="aviso"><p><b>Nuestro mayor riesgo:</b> todavía no confirmamos que el cobro por QR pueda renovarse de forma automática. En el piloto mediremos cuántos renuevan el segundo mes. El LTV está calculado antes de impuestos.</p></div>
+      </article>
+
+      <article class="ficha sector" id="burn-runway">
+        <div class="titulo-sector"><h2>3. Burn Rate y Runway</h2><button class="copiar" data-enlace="burn-runway">Copiar enlace</button></div>
+        <div class="marcador"><b>Bs 2,802</b><span>gastamos al mes sin vender (2027)</span></div>
+        <div class="marcador"><b>21.5 meses</b><span>aguanta la inversión sin ingresos</span></div>
+        <p>Todavía no tenemos ingresos y trabajamos con estimaciones. La inversión que solicitamos es de <b>US$ 5,000 = Bs 60,150</b>.</p>
+        <div class="recibo"><h4>Costos de operación 2027</h4><dl>
+          <div class="linea"><dt>Captación, alianzas y marketing</dt><dd>Bs 15,000</dd></div>
+          <div class="linea"><dt>Producto y desarrollo</dt><dd>Bs 8,030</dd></div>
+          <div class="linea"><dt>Alianzas con negocios</dt><dd>Bs 4,000</dd></div>
+          <div class="linea"><dt>Servidores y operación</dt><dd>Bs 3,000</dd></div>
+          <div class="linea"><dt>Legal, contador y reserva</dt><dd>Bs 3,000</dd></div>
+          <div class="linea total"><dt>Total del año</dt><dd>Bs 33,030</dd></div>
+        </dl></div>
+        <ul>
+          <li><b>Burn rate bruto:</b> 33,030 / 12 = Bs 2,752 al mes, más unos Bs 50 de la prueba gratis = Bs 2,802.</li>
+          <li><b>Burn rate neto promedio 2027</b> (descontando ingresos): 23,850 / 12 = Bs 1,988 al mes.</li>
+          <li><b>Runway sin ningún ingreso:</b> 60,150 / 2,802 = 21.5 meses.</li>
+          <li><b>Con la proyección</b> la caja no se agota: su punto más bajo es de unos Bs 35,700, en enero de 2028.</li>
+        </ul>
+        <p>Los socios no cobran sueldo fijo al inicio: reciben el 10% de las ventas (6% el socio líder y 4% el otro). Los sueldos de Bs 10,000 al mes empiezan cuando el negocio puede pagarlos, proyectado para enero de 2029.</p>
+        <h3>Punto de equilibrio solo con planes</h3>
+        <p>PE = costos fijos / (precio − costo variable − 10% de socios)</p>
+        <div class="tabla"><table class="num"><thead><tr><th>Año</th><th>Cálculo</th><th>Suscriptores necesarios</th><th>Proyectados en diciembre</th></tr></thead><tbody>
+          <tr><td>2027</td><td>2,752 / 13.23</td><td>208</td><td>98</td></tr>
+          <tr><td>2028</td><td>2,927 / 16.13</td><td>182</td><td>575</td></tr>
+          <tr><td>2029, con sueldos</td><td>12,750 / 20.40</td><td>625</td><td>1,870</td></tr>
+        </tbody></table></div>
+        <p>En 2027 no llegamos al equilibrio: para eso es la inversión.</p>
+      </article>
+
+      <article class="ficha sector" id="cvu">
+        <div class="titulo-sector"><h2>4. Costo Variable Unitario</h2><button class="copiar" data-enlace="cvu">Copiar enlace</button></div>
+        <div class="marcador"><b>Bs 2.43</b><span>cuesta atender a un suscriptor al mes</span></div>
+        <div class="marcador"><b>86%</b><span>del precio queda libre de ese costo</span></div>
+        <p>Damos 30 días gratis con todo Pro y después se paga una suscripción mensual: Básico Bs 10, Pro Bs 30, Dúo Bs 40 (2 cuentas) o Gremios Bs 60 (hasta 5).</p>
+        <div class="tabla"><table class="num"><thead><tr><th>Reparto esperado</th><th>2027</th><th>2028</th><th>2029</th></tr></thead><tbody>
+          <tr><td>Básico Bs 10</td><td>70%</td><td>55%</td><td>45%</td></tr>
+          <tr><td>Pro Bs 30</td><td>22%</td><td>33%</td><td>40%</td></tr>
+          <tr><td>Dúo Bs 40</td><td>5%</td><td>7%</td><td>9%</td></tr>
+          <tr><td>Gremios Bs 60</td><td>3%</td><td>5%</td><td>6%</td></tr>
+          <tr class="fuerte"><td>Precio promedio</td><td>Bs 17.40</td><td>Bs 21.20</td><td>Bs 23.70</td></tr>
+        </tbody></table></div>
+        <p>El CVu incluye solo los costos que aumentan con cada suscriptor.</p>
+        <div class="recibo"><h4>CVu de 2027</h4><dl>
+          <div class="linea"><dt>Comisión de cobro, 4.375%<small>60% QR al 2.5%, 25% tarjeta al 2.5%, 15% Google Play al 15%</small></dt><dd>Bs 0.76</dd></div>
+          <div class="linea"><dt>Soporte y servidor<small>(17.40 − 0.76) × 10%</small></dt><dd>Bs 1.66</dd></div>
+          <div class="linea total"><dt>CVu</dt><dd>Bs 2.43</dd></div>
+        </dl></div>
+        <div class="tabla"><table class="num"><thead><tr><th>Escenario de cobro</th><th>CVu</th></tr></thead><tbody>
+          <tr><td>Todo por QR sin comisión</td><td>Bs 1.74</td></tr>
+          <tr><td>Todo por QR al 2.5%</td><td>Bs 2.13</td></tr>
+          <tr class="fuerte"><td>Base</td><td>Bs 2.43</td></tr>
+          <tr><td>Todo por Google Play</td><td>Bs 4.09</td></tr>
+        </tbody></table></div>
+        <p class="nota">Son hipótesis que mediremos en el piloto.</p>
+      </article>
+
+      <article class="ficha sector" id="otros">
+        <div class="titulo-sector"><h2>5. Otros indicadores</h2><button class="copiar" data-enlace="otros">Copiar enlace</button></div>
+        <h3>Ingresos recurrentes</h3>
+        <div class="tabla"><table class="num"><thead><tr><th></th><th>2027</th><th>2028</th><th>2029</th></tr></thead><tbody>
+          <tr><td>Registrados (acumulado)</td><td>1,976</td><td>13,172</td><td>52,685</td></tr>
+          <tr><td>Suscriptores en diciembre</td><td>98</td><td>575</td><td>1,870</td></tr>
+          <tr><td>Ingreso recurrente de diciembre (planes)</td><td>Bs 1,705</td><td>Bs 12,190</td><td>Bs 44,319</td></tr>
+          <tr><td>Ingresos del año (todas las fuentes)</td><td>Bs 12,972</td><td>Bs 107,026</td><td>Bs 464,970</td></tr>
+          <tr class="fuerte"><td>Ganancia antes de impuestos</td><td class="negativo">−Bs 23,850</td><td>Bs 41,965</td><td>Bs 232,257</td></tr>
+        </tbody></table></div>
+        <p>Las proyecciones descuentan a quienes cancelan e incluyen una alianza con un banco que todavía no está acordada. <a href="../proyecciones/">Prueba otros valores en el simulador</a>.</p>
+        <h3>Payback: en cuánto tiempo un suscriptor devuelve lo que costó</h3>
+        <ul>
+          <li>Con el CAC máximo de Bs 31.50: 31.50 / 13.23 = <b>2.4 meses</b> (2.7 contando las cancelaciones).</li>
+          <li>Con el CAC previsto para 2027 de Bs 71: <b>5.4 meses</b> (9.2 contando las cancelaciones).</li>
+          <li>Con anuncios pagados (Bs 152 a 235): nunca se recupera, porque supera el LTV.</li>
+        </ul>
+      </article>
+
+      <article class="ficha sector" id="financiamiento">
+        <div class="titulo-sector"><h2>6. Fuentes de financiamiento</h2><button class="copiar" data-enlace="financiamiento">Copiar enlace</button></div>
+        <div class="marcador"><b>Bs 0</b><span>de financiamiento externo en los últimos 3 meses</span></div>
+        <p>No recibimos financiamiento externo en los últimos tres meses. El proyecto se sostiene con el trabajo y los recursos propios del equipo. Gracias a la oportunidad de Incuba Unión estamos despegando con nuestra startup.</p>
+      </article>
+
+      <article class="ficha sector" id="proyeccion-2027">
+        <div class="titulo-sector"><h2>7. Proyecciones de financiamiento 2027</h2><button class="copiar" data-enlace="proyeccion-2027">Copiar enlace</button></div>
+        <div class="tabla"><table><thead><tr><th>Fuente proyectada 2027</th><th>Monto</th><th>Estado</th></tr></thead><tbody>
+          <tr><td>Inversión solicitada a través de Incuba Unión</td><td>US$ 5,000 (Bs 60,150)</td><td>Por aprobar</td></tr>
+          <tr><td>Ingresos propios</td><td>Bs 12,972</td><td>Proyectado</td></tr>
+        </tbody></table></div>
+        <h3>En qué se usa la inversión</h3>
+        <div class="reparto-barra" aria-hidden="true"><i style="flex:35;background:#0a8f5c"></i><i style="flex:10;background:#f08f82"></i><i style="flex:20;background:#f5b63d"></i><i style="flex:15;background:#ee9a45"></i><i style="flex:10;background:#3a78c2"></i><i style="flex:10;background:#9aaba4"></i></div>
+        <div class="tabla"><table class="num"><thead><tr><th>Uso</th><th>%</th><th>US$</th><th>Bs</th></tr></thead><tbody>
+          <tr><td>Captación y alianzas</td><td>35%</td><td>1,750</td><td>21,053</td></tr>
+          <tr><td>Marketing</td><td>10%</td><td>500</td><td>6,015</td></tr>
+          <tr><td>Producto y desarrollo</td><td>20%</td><td>1,000</td><td>12,030</td></tr>
+          <tr><td>Alianzas con negocios</td><td>15%</td><td>750</td><td>9,023</td></tr>
+          <tr><td>Servidores y operación</td><td>10%</td><td>500</td><td>6,015</td></tr>
+          <tr><td>Legal y reserva</td><td>10%</td><td>500</td><td>6,015</td></tr>
+        </tbody></table></div>
+        <h3>Retorno</h3>
+        <p>Del financiamiento actual no hay retorno porque no hubo financiamiento. En 2027 proyectamos una pérdida de Bs 23,850 y en 2028 la primera ganancia anual, de Bs 41,965. En tres años proyectamos <b>Bs 250,373 antes de impuestos, 4.2 veces la inversión</b> (cerca de Bs 111,000 después de impuestos, con una estimación que debe revisar un contador).</p>
+        <p>Es lo que genera la empresa; lo que recibe quien invierte dependerá del acuerdo.</p>
+      </article>
+    </div>
+  </div>
+</main>
+<div id="pie"></div>
+<script src="../assets/sitio.js"></script>
+</body>
+</html>

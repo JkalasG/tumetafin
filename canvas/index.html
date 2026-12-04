@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canvas del negocio de TuMetaFin</title>
+  <meta name="description" content="Los nueve bloques del modelo de negocio de TuMetaFin.">
+  <meta property="og:image" content="../assets/img/compartir.jpg">
+  <meta name="theme-color" content="#14503c">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Baloo+2:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body data-pagina="canvas" data-raiz="../">
+<div id="cabecera"></div>
+<main>
+  <section class="banda cielo">
+    <div class="caja">
+      <h1>El canvas del negocio</h1>
+      <p class="entrada">Toca un bloque para leer el detalle.</p>
+      <div class="lienzo">
+        <a class="l-socios" href="#socios"><h3><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M15 14c4 0 7 2 7 5"/></svg>Socios clave</h3><ul><li>Google Firebase y Google Play</li><li>Proveedor de cobro (evaluando)</li><li>Banco Unión (buscamos)</li><li>Neobancos y comercios</li><li>Universidades y empresas</li></ul></a>
+        <a class="l-actividades" href="#actividades"><h3><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Actividades</h3><ul><li>Desarrollar la app</li><li>Mejorar el juego con Inu</li><li>Pilotos y entrevistas</li><li>Proteger los datos</li></ul></a>
+        <a class="l-recursos" href="#recursos"><h3><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/></svg>Recursos</h3><ul><li>App Android y Firebase</li><li>Marca e Inu</li><li>El equipo</li></ul></a>
+        <a class="l-valor" href="#valor"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>Propuesta de valor</h3><ul><li>Saber en qué se va el dinero</li><li>Crear el hábito de ahorrar</li><li>Registro rápido y sin internet</li><li>Inu crece con cada registro</li><li>Solo, en pareja o en grupo</li></ul></a>
+        <a class="l-relaciones" href="#relaciones"><h3><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z"/></svg>Relaciones</h3><ul><li>Cercana y automatizada</li><li>Rachas, niveles y premios</li><li>Soporte por WhatsApp</li></ul></a>
+        <a class="l-canales" href="#canales"><h3><svg viewBox="0 0 24 24"><path d="M3 11v3h4l9 5V6l-9 5zM19 9a5 5 0 0 1 0 7"/></svg>Canales</h3><ul><li>Universidades y gremios</li><li>QR en negocios y ferias</li><li>TikTok, Reels y referidos</li></ul></a>
+        <a class="l-segmentos" href="#segmentos"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/></svg>Segmentos</h3><ul><li>Trabajadores de 20 a 50 años de El Alto y La Paz</li><li>Parejas</li><li>Grupos y gremios</li><li>Después: estudiantes, empresas y bancos</li></ul></a>
+        <a class="l-costos" href="#costos"><h3><svg viewBox="0 0 24 24"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2zM9 8h6M9 12h6"/></svg>Estructura de costos</h3><ul><li>Captación y alianzas 35%, marketing 10%</li><li>Producto y desarrollo 20%, alianzas con negocios 15%</li><li>Servidores 10%, legal y reserva 10%</li></ul></a>
+        <a class="l-ingresos" href="#ingresos"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.6-2.4-6-2.4-6 .3 0 2.9 6 1.5 6 4.4 0 2.7-5.4 2.7-6 .3M12 5.5v13"/></svg>Fuentes de ingresos</h3><ul><li>Planes: Bs 10, 30, 40 y 60 al mes</li><li>Comercios: 8% por canje y cuota</li><li>Banco: Bs 15 por cuenta abierta</li></ul></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="caja">
+    <article class="ficha sector" id="socios">
+      <div class="titulo-sector"><h2>Socios clave</h2><button class="copiar" data-enlace="socios">Copiar enlace</button></div>
+      <p><b>Hoy:</b> Google Firebase gestiona las cuentas y guarda la información en la nube. <b>Para el lanzamiento:</b> Google Play como canal de distribución y un proveedor que permita cobrar los planes de forma automatizada; evaluamos la API de un banco y Banco Económico parece el más fácil de implementar. <b>Después:</b> un proveedor de inteligencia artificial para consejos de ahorro.</p>
+      <div class="tabla"><table><thead><tr><th>Aliado que buscamos</th><th>Qué gana</th><th>Qué aporta a TuMetaFin</th></tr></thead><tbody>
+        <tr><td><b>Banco Unión</b></td><td>Nuevos ahorristas, cuentas más activas y apoyo a la educación financiera</td><td>Un miembro más del equipo, alcance y pago por cuenta abierta</td></tr>
+        <tr><td><b>Neobancos y otras entidades</b></td><td>Clientes interesados en ahorrar, pagando solo por referidos efectivos</td><td>Metas vinculadas a sus cuentas, con permiso</td></tr>
+        <tr><td><b>Comercios y marcas</b></td><td>Clientes nuevos, más ventas y canjes medibles</td><td>Descuentos como premios, comisión y cuota</td></tr>
+        <tr><td><b>Universidades</b></td><td>Educación financiera práctica, piloto sin costo e investigación</td><td>Estudiantes y espacios para retos</td></tr>
+        <tr><td><b>Empresas</b></td><td>Un beneficio contra el estrés por dinero, sin ver los gastos de cada persona</td><td>Grupos de usuarios</td></tr>
+      </tbody></table></div>
+      <p><a href="../negocios/">Ver cada alianza</a></p>
+    </article>
+
+    <article class="ficha sector" id="actividades">
+      <div class="titulo-sector"><h2>Actividades clave</h2><button class="copiar" data-enlace="actividades">Copiar enlace</button></div>
+      <ul>
+        <li>Mantener la app rápida, sencilla y útil sin internet, con metas y recordatorios.</li>
+        <li>Mejorar el juego con Inu: niveles, rachas y recompensas.</li>
+        <li>Validar con pilotos y entrevistas el uso, la constancia y la disposición a pagar.</li>
+        <li>Proteger la información para que cada persona acceda solo a sus propios datos.</li>
+        <li>En distribución: publicar en Google Play y difundir en TikTok, Reels, referidos, universidades y asociaciones de comerciantes.</li>
+        <li>En ingresos: cobrar, retener suscriptores y gestionar alianzas con entidades financieras, comercios y empresas.</li>
+      </ul>
+    </article>
+
+    <article class="ficha sector" id="valor">
+      <div class="titulo-sector"><h2>Propuesta de valor</h2><button class="copiar" data-enlace="valor">Copiar enlace</button></div>
+      <p>TuMetaFin ayuda a las personas a saber en qué gastan su dinero y a crear el hábito de ahorrar. Permite registrar gastos en pocos pasos y sin internet, mientras Inu, una mascota virtual, crece con cada registro. Reemplaza el cuaderno y la memoria por una forma sencilla y entretenida de controlar el dinero, solo, en pareja o en grupo.</p>
+    </article>
+
+    <article class="ficha sector" id="relaciones">
+      <div class="titulo-sector"><h2>Relaciones con clientes</h2><button class="copiar" data-enlace="relaciones">Copiar enlace</button></div>
+      <p>Una relación cercana y principalmente automatizada: Inu, los niveles y las rachas motivan el hábito, con recordatorios, premios como una semana Pro gratis y una sección de ayuda. Durante el piloto damos soporte por WhatsApp y recogemos sugerencias. Es un modelo de bajo costo por usuario, basado en desarrollo y tiempo del equipo, que ampliaremos al crecer.</p>
+    </article>
+
+    <article class="ficha sector" id="segmentos">
+      <div class="titulo-sector"><h2>Segmentos de cliente</h2><button class="copiar" data-enlace="segmentos">Copiar enlace</button></div>
+      <p>Nuestro cliente más importante es el <b>trabajador dependiente o independiente de 20 a 50 años</b> de El Alto y La Paz que controla sus gastos con cuaderno o memoria. También servimos a <b>parejas</b> que quieren ahorrar juntas y a <b>grupos</b> de amigos o gremios. Después atenderemos a estudiantes universitarios, empresas y entidades financieras.</p>
+      <p>En 8 entrevistas exploratorias en El Alto, ninguna persona usaba una aplicación de finanzas.</p>
+      <p><a href="../para-quien/">Ver sus historias</a></p>
+    </article>
+
+    <article class="ficha sector" id="recursos">
+      <div class="titulo-sector"><h2>Recursos clave</h2><button class="copiar" data-enlace="recursos">Copiar enlace</button></div>
+      <p>Una app Android funcional desarrollada con React Native y Expo, Firebase para cuentas y datos, la marca y su mascota. En distribución: Google Play, contenido en TikTok y Reels y contactos con universidades y comerciantes. En la relación con clientes: la ayuda, el soporte por WhatsApp y el tiempo del equipo. En ingresos: los planes, el sistema de cobro, los códigos de cupones y las alianzas.</p>
+    </article>
+
+    <article class="ficha sector" id="canales">
+      <div class="titulo-sector"><h2>Canales</h2><button class="copiar" data-enlace="canales">Copiar enlace</button></div>
+      <p>Contacto directo en universidades y asociaciones de comerciantes, ferias, códigos QR en negocios, videos en TikTok y Reels y referidos. Hasta ahora usamos el contacto presencial en entrevistas, que nos permitió mostrar la app y recibir opiniones. En los pilotos mediremos qué canal consigue más usuarios activos. El trabajo presencial implica transporte y material; Google Play cobra un registro único de US$ 25.</p>
+    </article>
+
+    <article class="ficha sector" id="costos">
+      <div class="titulo-sector"><h2>Estructura de costos</h2><button class="copiar" data-enlace="costos">Copiar enlace</button></div>
+      <p>La inversión de US$ 5,000 se reparte así. A futuro sumaremos inteligencia artificial, soporte, comisiones de cobro y sueldos.</p>
+      <div class="reparto-barra" aria-hidden="true"><i style="flex:35;background:#0a8f5c"></i><i style="flex:10;background:#f08f82"></i><i style="flex:20;background:#f5b63d"></i><i style="flex:15;background:#ee9a45"></i><i style="flex:10;background:#3a78c2"></i><i style="flex:10;background:#9aaba4"></i></div>
+      <div class="tabla"><table class="num"><thead><tr><th>Partida (en el orden de la barra)</th><th>%</th><th>US$</th></tr></thead><tbody>
+        <tr><td>Captación y alianzas</td><td>35%</td><td>1,750</td></tr>
+        <tr><td>Marketing</td><td>10%</td><td>500</td></tr>
+        <tr><td>Producto y desarrollo</td><td>20%</td><td>1,000</td></tr>
+        <tr><td>Alianzas con negocios</td><td>15%</td><td>750</td></tr>
+        <tr><td>Servidores y operación</td><td>10%</td><td>500</td></tr>
+        <tr><td>Legal y reserva</td><td>10%</td><td>500</td></tr>
+      </tbody></table></div>
+    </article>
+
+    <article class="ficha sector" id="ingresos">
+      <div class="titulo-sector"><h2>Fuentes de ingresos</h2><button class="copiar" data-enlace="ingresos">Copiar enlace</button></div>
+      <ol>
+        <li><b>Suscripciones:</b> 30 días gratis y luego Básico Bs 10, Pro Bs 30, Dúo Bs 40 o Gremios Bs 60. Cobro por QR, tarjeta o Google Play, según las reglas de publicación.</li>
+        <li><b>Comercios aliados:</b> 8% de cada compra canjeada y una cuota mensual por promocionarse.</li>
+        <li><b>Banco aliado:</b> Bs 15 por cada cuenta abierta desde la app, con autorización del usuario.</li>
+      </ol>
+      <p>Las suscripciones son la fuente principal en la proyección de 2027 a 2029. Hoy todavía no generamos ingresos y validaremos precios y fuentes en el piloto. <a href="../negocios/#como-ganamos">Ver cuánto aporta cada una</a>.</p>
+    </article>
+  </div>
+</main>
+<div id="pie"></div>
+<script src="../assets/sitio.js"></script>
+</body>
+</html>
